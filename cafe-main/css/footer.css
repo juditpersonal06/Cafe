@@ -1,0 +1,8 @@
+/* Footer section */
+.footer {
+  background: var(--bar-bg);
+  color: var(--bar-text);
+  text-align: center;
+  padding: 24px 0;
+  font-size: 0.9rem;
+}

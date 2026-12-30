@@ -1,0 +1,28 @@
+/* Headings, subtitles, and text helpers */
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--dark);
+}
+
+.section-subtitle {
+  color: var(--text);
+  margin-bottom: 28px;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.text-right {
+  text-align: right !important;
+}
+
+h1, h2, .section-title, .logo, .cart-summary h3, .modal-header h3, .order-success h3 {
+  font-family: var(--font-head);
+}
+
+input, button, select, textarea {
+  font-family: inherit;
+  color: var(--dark);
+}

@@ -1,0 +1,33 @@
+/* Print styles for printing the receipt cleanly */
+@media print {
+  /* Always print dark-on-white, even in dark mode */
+  :root, :root[data-theme="dark"] {
+    color-scheme: light;
+    --dark: #000000;
+    --text: #333333;
+    --accent: #333333;
+    --page: #ffffff;
+    --surface-raised: #ffffff;
+    --border: #cccccc;
+    --light-bg: #f4f4f4;
+  }
+
+  .navbar, .hero, .menu-column, .footer, .receipt-actions, .toast,
+  .sidebar-title, .cart-layout, .modal-backdrop {
+    display: none !important;
+  }
+
+  .main-layout { display: block; }
+
+  .sidebar-column {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .receipt-card {
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+}

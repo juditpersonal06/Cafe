@@ -1,0 +1,49 @@
+/* Color palette, fonts, and border radius variables */
+:root {
+  color-scheme: light;
+  --primary: #553722;
+  --primary-hover: #432a19;
+  --on-primary: #ffffff;
+  --accent: #8e4e20;
+  --on-accent: #ffffff;
+  --tea: #24434b;
+  --dark: #251911;          /* main text */
+  --text: #50453e;          /* secondary text */
+  --page: #fff8f5;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --light-bg: #fff1ea;      /* soft fills */
+  --nav-bg: #ffffff;
+  --bar-bg: #3c2d24;        /* footer, cart pill, toast */
+  --bar-text: #fff8f5;
+  --border: #d4c3ba;
+  --border-strong: #82746d;
+  --danger: #dc2626;
+  --success: #16a34a;
+  --radius: 12px;
+  --max-width: 1280px;
+  --font-body: 'Lato', 'Segoe UI', Tahoma, sans-serif;
+  --font-head: 'Crimson Pro', Georgia, serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #eabda0;
+  --primary-hover: #f4cdb3;
+  --on-primary: #432a19;
+  --accent: #ffb689;
+  --on-accent: #432a19;
+  --tea: #accdd6;
+  --dark: #f7ded0;
+  --text: #d4c3ba;
+  --page: #1c1109;
+  --surface: #2a1d15;
+  --surface-raised: #35271e;
+  --light-bg: #35271e;
+  --nav-bg: #170c05;
+  --bar-bg: #170c05;
+  --bar-text: #d4c3ba;
+  --border: #50453e;
+  --border-strong: #9d8e85;
+  --danger: #f87171;
+}
